@@ -1,0 +1,127 @@
+/* Design tokens: CSS custom properties defined in :root
+   for reuse throughout the project's stylesheets. */
+
+:root {
+  /* Colors. Dark theme */
+  --color-background: #23262f;
+  --color-text: #dde1e1;
+  --color-heading: #d9d9d0;
+  --color-text-muted: #908e9b;
+  --color-accent: #ff3287;
+  --color-secondary: #23b9f6;
+
+  /* Navigation and footer */
+  --color-nav-text: #dfdfd6;
+  --color-footer-background: #202127;
+  --color-footer-text: #dfdfd6;
+
+  /* Buttons */
+  --color-button-background: #dfdfd6;
+  --color-button-text: #1b1b1f;
+  --color-button-hover: #c7c7c0;
+
+  /* Typography */
+  --font-heading: 'Space Mono', monospace;
+  --font-subheading: 'Reddit Mono', monospace;
+  --font-body: 'PT Sans', sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 4rem;
+
+  /* Border radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+
+  /* Layout */
+  --container-max-width: 1200px;
+}
+
+/* Light theme: override colors when the theme
+   switch is checked, preserving shared design tokens. */
+:root:has(#theme-toggle:checked) {
+  --color-background: #ffffff;
+  --color-text: #1f262c;
+  --color-heading: #1f262c;
+  --color-text-muted: #595762;
+  --color-accent: #c2185b;
+  --color-secondary: #0077a6;
+  --color-nav-text: #1f262c;
+}
+
+/* Box model: include padding and borders in element dimensions
+   to simplify layout calculations. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Base reset: remove default spacing for consistent layouts. */
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+/* Responsive images: prevent images from exceeding
+   their container width while preserving aspect ratio. */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Global typography and theme-aware document styles */
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-heading);
+  line-height: 1.2;
+}
+
+h3 {
+  font-family: var(--font-subheading);
+  font-weight: 600;
+  color: var(--color-heading);
+  line-height: 1.4;
+}
+
+/* Form controls inherit the document typography. */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Responsive container: limit content width and maintain
+   consistent horizontal spacing across screen sizes. */
+.container {
+  width: 100%;
+  max-width: var(--container-max-width);
+  margin-inline: auto;
+  padding-inline: var(--spacing-sm);
+}
+
+/* Mobile-first layout: increase horizontal spacing
+   on larger screens. */
+@media (min-width: 768px) {
+  .container {
+    padding-inline: var(--spacing-lg);
+  }
+}

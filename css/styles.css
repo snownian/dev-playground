@@ -1,0 +1,13 @@
+/* External typography */
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&family=Reddit+Mono:wght@400;500;600&family=Space+Mono:wght@700&display=swap');
+
+/* Global styles: design tokens, reset and base typography */
+@import url('./base.css');
+
+/* Component styles: isolated styles for each page section */
+@import url('./header.css');
+@import url('./hero.css');
+@import url('./playground.css');
+@import url('./gallery.css');
+@import url('./contact.css');
+@import url('./footer.css');
