@@ -1,0 +1,82 @@
+/* Hero: background illustration and centered content */
+.hero {
+  background-image: url('../assets/img/hero.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-block: var(--spacing-xl);
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  text-align: center;
+}
+
+/* Hero typography */
+.hero h1 {
+  font-size: clamp(1.75rem, 5vw, 3.5rem);
+}
+
+.hero h1 span {
+  color: var(--color-accent);
+}
+
+.hero-subtitle {
+  font-family: var(--font-subheading);
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: 500;
+  color: var(--color-secondary);
+}
+
+.hero-description {
+  max-width: 600px;
+  color: var(--color-text-muted);
+}
+
+/* Call-to-action layout */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-sm);
+}
+
+.hero-actions a {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+/* Primary button */
+.btn-primary {
+  background-color: var(--color-button-background);
+  color: var(--color-button-text);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-button-hover);
+}
+
+/* Glassmorphism button */
+.btn-glass {
+  background-color: rgba(144, 142, 155, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--color-text-muted);
+  color: var(--color-text);
+}
+
+.btn-glass:hover {
+  background-color: rgba(144, 142, 155, 0.2);
+}
+
+/* Desktop hero spacing */
+@media (min-width: 1024px) {
+  .hero {
+    padding-block: 8rem;
+  }
+}

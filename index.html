@@ -7,22 +7,45 @@
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <header>
-      <nav aria-label="Navegación principal">
-        <ul>
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#playground">Playground</a></li>
-          <li><a href="#galeria">Galería</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
-      </nav>
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="brand" href="#inicio"> Dev<span>Playground</span> </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#playground">Playground</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="theme-switch">
+          <input type="checkbox" id="theme-toggle" />
+          <label for="theme-toggle">Modo claro</label>
+        </div>
+      </div>
     </header>
 
     <main>
       <!-- Hero -->
-      <section id="inicio">
-        <h1>DevPlayground</h1>
-        <p>Aprendé. Experimentá. Creá.</p>
+      <section id="inicio" class="hero">
+        <div class="container hero-content">
+          <h1>Dev<span>Playground</span></h1>
+
+          <p class="hero-subtitle">Aprendé. Experimentá. Creá.</p>
+
+          <p class="hero-description">
+            Explorá el mundo de la programación, experimentá con código y
+            aprendé a través de ejercicios interactivos.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn-primary" href="#playground"> Empezar a aprender </a>
+
+            <a class="btn-glass" href="#galeria"> Explorar galería </a>
+          </div>
+        </div>
       </section>
 
       <!-- Interactive playgrounds -->

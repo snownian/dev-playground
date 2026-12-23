@@ -8,7 +8,7 @@
   --color-heading: #d9d9d0;
   --color-text-muted: #908e9b;
   --color-accent: #ff3287;
-  --color-secondary: #23b9f6;
+  --color-secondary: #07b6f9;
 
   /* Navigation and footer */
   --color-nav-text: #dfdfd6;
@@ -40,15 +40,12 @@
   --container-max-width: 1200px;
 }
 
-/* Light theme: override colors when the theme
-   switch is checked, preserving shared design tokens. */
+/* Light theme: preserve brand colors */
 :root:has(#theme-toggle:checked) {
   --color-background: #ffffff;
   --color-text: #1f262c;
   --color-heading: #1f262c;
   --color-text-muted: #595762;
-  --color-accent: #c2185b;
-  --color-secondary: #0077a6;
   --color-nav-text: #1f262c;
 }
 
