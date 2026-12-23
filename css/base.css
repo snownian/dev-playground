@@ -40,15 +40,6 @@
   --container-max-width: 1200px;
 }
 
-/* Light theme: preserve brand colors */
-:root:has(#theme-toggle:checked) {
-  --color-background: #ffffff;
-  --color-text: #1f262c;
-  --color-heading: #1f262c;
-  --color-text-muted: #595762;
-  --color-nav-text: #1f262c;
-}
-
 /* Box model: include padding and borders in element dimensions
    to simplify layout calculations. */
 *,

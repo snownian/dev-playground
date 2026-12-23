@@ -19,11 +19,6 @@
             <li><a href="#contacto">Contacto</a></li>
           </ul>
         </nav>
-
-        <div class="theme-switch">
-          <input type="checkbox" id="theme-toggle" />
-          <label for="theme-toggle">Modo claro</label>
-        </div>
       </div>
     </header>
 
@@ -49,8 +44,164 @@
       </section>
 
       <!-- Interactive playgrounds -->
-      <section id="playground">
-        <h2>Playground</h2>
+      <section id="playground" class="playground">
+        <div class="container">
+          <h2>Playground</h2>
+
+          <p class="section-description">
+            Experimentá con CSS y descubrí cómo funciona.
+          </p>
+
+          <div class="playground-grid">
+            <!-- Box Model -->
+            <article class="playground-card">
+              <img
+                class="card-mascot"
+                src="assets/img/octobyte.webp"
+                alt="Octobyte"
+              />
+
+              <h3>Box Model</h3>
+
+              <p>Necesito mi espacio personal. Eso se llama margin.</p>
+              <form class="box-model-demo">
+                <fieldset class="demo-controls">
+                  <legend>Margin</legend>
+
+                  <label>
+                    <input type="radio" name="margin" value="0" />
+                    0px
+                  </label>
+
+                  <label>
+                    <input type="radio" name="margin" value="16" checked />
+                    16px
+                  </label>
+
+                  <label>
+                    <input type="radio" name="margin" value="32" />
+                    32px
+                  </label>
+                </fieldset>
+
+                <fieldset class="demo-controls">
+                  <legend>Padding</legend>
+
+                  <label>
+                    <input type="radio" name="padding" value="0" />
+                    0px
+                  </label>
+
+                  <label>
+                    <input type="radio" name="padding" value="16" checked />
+                    16px
+                  </label>
+
+                  <label>
+                    <input type="radio" name="padding" value="32" />
+                    32px
+                  </label>
+                </fieldset>
+
+                <div class="demo-preview">
+                  <div class="box-model-margin">
+                    <div class="box-model-element">
+                      <div class="box-model-content">Content</div>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="reset" class="demo-button">
+                  Restablecer valores
+                </button>
+              </form>
+            </article>
+
+            <!-- Flex Direction -->
+            <article class="playground-card">
+              <img
+                class="card-mascot"
+                src="assets/img/octobyte.webp"
+                alt="Octobyte"
+              />
+
+              <h3>Flex Direction</h3>
+
+              <p>¿En fila o en columna? Soy flexible.</p>
+              <form class="flex-direction-demo">
+                <fieldset class="demo-controls">
+                  <legend>Flex Direction</legend>
+
+                  <label>
+                    <input type="radio" name="direction" value="row" checked />
+                    row
+                  </label>
+
+                  <label>
+                    <input type="radio" name="direction" value="column" />
+                    column
+                  </label>
+                </fieldset>
+
+                <div class="demo-preview">
+                  <div class="direction-container">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                  </div>
+                </div>
+
+                <button type="reset" class="demo-button">
+                  Restablecer valores
+                </button>
+              </form>
+            </article>
+
+            <!-- Flex Wrap -->
+            <article class="playground-card">
+              <img
+                class="card-mascot"
+                src="assets/img/octobyte.webp"
+                alt="Octobyte"
+              />
+
+              <h3>Flex Wrap</h3>
+
+              <p>Si no entramos todos, hacemos otra fila.</p>
+
+              <form class="flex-wrap-demo">
+                <fieldset class="demo-controls">
+                  <legend>Flex Wrap</legend>
+
+                  <label>
+                    <input type="radio" name="wrap" value="wrap" checked />
+                    wrap
+                  </label>
+
+                  <label>
+                    <input type="radio" name="wrap" value="nowrap" />
+                    nowrap
+                  </label>
+                </fieldset>
+
+                <div class="demo-preview">
+                  <div class="wrap-container">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                  </div>
+                </div>
+
+                <button type="reset" class="demo-button">
+                  Restablecer valores
+                </button>
+              </form>
+            </article>
+          </div>
+        </div>
       </section>
 
       <!-- Educational gallery -->
