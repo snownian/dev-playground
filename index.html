@@ -6,10 +6,11 @@
     <title>DevPlayground | Aprendé, experimentá y creá</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
+
   <body>
     <header class="site-header">
       <div class="container header-content">
-        <a class="brand" href="#inicio"> Dev<span>Playground</span> </a>
+        <a class="brand" href="#inicio">Dev<span>Playground</span></a>
 
         <nav class="main-nav" aria-label="Navegación principal">
           <ul class="nav-list">
@@ -64,22 +65,34 @@
               <h3>Box Model</h3>
 
               <p>Necesito mi espacio personal. Eso se llama margin.</p>
-              <form class="box-model-demo">
+
+              <form class="demo">
                 <fieldset class="demo-controls">
                   <legend>Margin</legend>
 
-                  <label>
-                    <input type="radio" name="margin" value="0" />
+                  <label for="margin-0">
+                    <input type="radio" id="margin-0" name="margin" value="0" />
                     0px
                   </label>
 
-                  <label>
-                    <input type="radio" name="margin" value="16" checked />
+                  <label for="margin-16">
+                    <input
+                      type="radio"
+                      id="margin-16"
+                      name="margin"
+                      value="16"
+                      checked
+                    />
                     16px
                   </label>
 
-                  <label>
-                    <input type="radio" name="margin" value="32" />
+                  <label for="margin-32">
+                    <input
+                      type="radio"
+                      id="margin-32"
+                      name="margin"
+                      value="32"
+                    />
                     32px
                   </label>
                 </fieldset>
@@ -87,18 +100,34 @@
                 <fieldset class="demo-controls">
                   <legend>Padding</legend>
 
-                  <label>
-                    <input type="radio" name="padding" value="0" />
+                  <label for="padding-0">
+                    <input
+                      type="radio"
+                      id="padding-0"
+                      name="padding"
+                      value="0"
+                    />
                     0px
                   </label>
 
-                  <label>
-                    <input type="radio" name="padding" value="16" checked />
+                  <label for="padding-16">
+                    <input
+                      type="radio"
+                      id="padding-16"
+                      name="padding"
+                      value="16"
+                      checked
+                    />
                     16px
                   </label>
 
-                  <label>
-                    <input type="radio" name="padding" value="32" />
+                  <label for="padding-32">
+                    <input
+                      type="radio"
+                      id="padding-32"
+                      name="padding"
+                      value="32"
+                    />
                     32px
                   </label>
                 </fieldset>
@@ -128,17 +157,29 @@
               <h3>Flex Direction</h3>
 
               <p>¿En fila o en columna? Soy flexible.</p>
-              <form class="flex-direction-demo">
+
+              <form class="demo">
                 <fieldset class="demo-controls">
                   <legend>Flex Direction</legend>
 
-                  <label>
-                    <input type="radio" name="direction" value="row" checked />
+                  <label for="direction-row">
+                    <input
+                      type="radio"
+                      id="direction-row"
+                      name="direction"
+                      value="row"
+                      checked
+                    />
                     row
                   </label>
 
-                  <label>
-                    <input type="radio" name="direction" value="column" />
+                  <label for="direction-column">
+                    <input
+                      type="radio"
+                      id="direction-column"
+                      name="direction"
+                      value="column"
+                    />
                     column
                   </label>
                 </fieldset>
@@ -169,17 +210,28 @@
 
               <p>Si no entramos todos, hacemos otra fila.</p>
 
-              <form class="flex-wrap-demo">
+              <form class="demo">
                 <fieldset class="demo-controls">
                   <legend>Flex Wrap</legend>
 
-                  <label>
-                    <input type="radio" name="wrap" value="wrap" checked />
+                  <label for="wrap-wrap">
+                    <input
+                      type="radio"
+                      id="wrap-wrap"
+                      name="wrap"
+                      value="wrap"
+                      checked
+                    />
                     wrap
                   </label>
 
-                  <label>
-                    <input type="radio" name="wrap" value="nowrap" />
+                  <label for="wrap-nowrap">
+                    <input
+                      type="radio"
+                      id="wrap-nowrap"
+                      name="wrap"
+                      value="nowrap"
+                    />
                     nowrap
                   </label>
                 </fieldset>
