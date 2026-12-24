@@ -2,6 +2,10 @@
 
 Plataforma educativa e interactiva para aprender, practicar y experimentar con conceptos de desarrollo web y programación mediante ejercicios prácticos y visuales.
 
+## Demo
+
+[Acceder a DevPlayground](https://snownian.github.io/dev-playground/)
+
 ## Tecnologías
 
 - HTML5
